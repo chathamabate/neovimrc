@@ -43,6 +43,7 @@ $(eval $(call COPY_RELATION,nixos,nixos,/etc/nixos,,))
 
 $(eval $(call COPY_RELATION,nvim,nvim,$(HOME)/.config/nvim,plugin,y))
 $(eval $(call COPY_RELATION,tmux,tmux,$(HOME)/.config/tmux,plugins,y))
+$(eval $(call COPY_RELATION,tmux-powerline,tmux-powerline,$(HOME)/.config/tmux-powerline,,y))
 $(eval $(call COPY_RELATION,hypr,hypr,$(HOME)/.config/hypr,,y))
 $(eval $(call COPY_RELATION,waybar,waybar,$(HOME)/.config/waybar,,y))
 $(eval $(call COPY_RELATION,alacritty,alacritty,$(HOME)/.config/alacritty,,y))

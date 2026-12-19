@@ -8,10 +8,10 @@ import = ["~/.config/alacritty/themes/torchlight.toml"]
 TERM = "xterm-256color"
 
 [window]
-padding = { x = 10, y = 10 }
 # Options: "Full", "None", "Transparent" (macOS), "Buttonless" (macOS)
+padding = {x = 5, y = 5}
 decorations = "Full"
-opacity = 0.95
+opacity = 1.0
 blur = true
 
 [scrolling]
@@ -19,7 +19,7 @@ history = 10000
 multiplier = 3
 
 [font]
-size = 14.0
+size = 12.0
 
 [font.normal]
 family = "JetBrainsMono Nerd Font"
@@ -34,7 +34,7 @@ family = "JetBrainsMono Nerd Font"
 style = "Italic"
 
 [cursor]
-style = { shape = "Line", blinking = "On" }
+style = { shape = "Block" }
 
 [mouse]
 hide_when_typing = true

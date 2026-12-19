@@ -8,6 +8,8 @@
       waybar
       hyprpaper
 
+      nerd-fonts.jetbrains-mono
+
       ripgrep
       tree
       unzip
@@ -44,6 +46,8 @@
     # DO NOT CHANGE
     stateVersion = "26.05"; 
   };
+
+  fonts.fontconfig.enable = true;
 
   programs = {
     # Configurable programs which need only a few simple configurations
