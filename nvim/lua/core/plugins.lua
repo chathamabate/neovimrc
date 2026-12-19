@@ -65,6 +65,7 @@ return require('packer').startup(function(use)
   use "ntk148v/komau.vim"
   use "aikhe/fleur.nvim"
   use "nikolvs/vim-sunbather"
+  use "skylarmb/torchlight.nvim"
 
   -- Automatically set up your configuration after cloning packer.nvim
   -- Put this at the end after all plugins

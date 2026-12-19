@@ -21,7 +21,7 @@ hl.monitor({
 ---------------------
 
 -- Set programs that you use
-local terminal    = "kitty"
+local terminal    = "alacritty"
 local browser     = "chromium"
 
 -------------------

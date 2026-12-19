@@ -34,7 +34,7 @@
 
   environment = with pkgs; { 
     systemPackages = [ 
-      wget 
+      wget
     ]; 
   };
 

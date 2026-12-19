@@ -19,6 +19,12 @@
 
       vscode-langservers-extracted
       clang-tools
+      doxygen
+
+      gcc
+      glow # Markdown viewer
+      pixelorama
+      feh
 
       # Cross compiler stuff for FernOS Dev.
       pkgsCross.i686-embedded.buildPackages.gcc
@@ -63,10 +69,8 @@
       '';
     };
 
-    kitty = {
-      enable = true;
-      themeFile = "Catppuccin-Mocha";
-      extraConfig = "background_opacity 0.9";
+    alacritty = {
+        enable = true;
     };
 
     chromium = { enable = true; };
