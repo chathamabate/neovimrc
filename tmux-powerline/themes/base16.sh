@@ -136,16 +136,14 @@ fi
 if [ -z "$TMUX_POWERLINE_RIGHT_STATUS_SEGMENTS" ]; then
 	TMUX_POWERLINE_RIGHT_STATUS_SEGMENTS=(
 		# "earthquake 3 0"
-		"load brightblack yellow default_separator default"
 		#"tmux_mem_cpu_load 234 136"
-		"battery blue black"
 		#"air ${TMUX_POWERLINE_SEG_AIR_COLOR} 255"
-		"weather brightblue black"
 		#"rainbarf 0 ${TMUX_POWERLINE_DEFAULT_FOREGROUND_COLOR}"
 		#"xkb_layout 125 117"
 		"date_day cyan black"
 		"date cyan black ${TMUX_POWERLINE_SEPARATOR_LEFT_THIN}"
 		"time cyan black ${TMUX_POWERLINE_SEPARATOR_LEFT_THIN}"
+		"battery blue black"
 		#"utc_time 235 136 ${TMUX_POWERLINE_SEPARATOR_LEFT_THIN}"
 	)
 fi
