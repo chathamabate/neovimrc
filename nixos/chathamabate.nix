@@ -27,6 +27,7 @@
       glow # Markdown viewer
       pixelorama
       feh
+      imagemagick
 
       # Cross compiler stuff for FernOS Dev.
       pkgsCross.i686-embedded.buildPackages.gcc
