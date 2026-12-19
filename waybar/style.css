@@ -3,6 +3,7 @@
  * Clean, minimal, consistent module pills
  */
 
+/*
 @define-color base     #1e1e2e;
 @define-color mantle    #181825;
 @define-color crust     #11111b;
@@ -14,15 +15,16 @@
 
 @define-color surface0  #313244;
 @define-color surface1  #45475a;
+*/
 
-@define-color mauve     #cba6f7;
-@define-color lavender  #b4befe;
-@define-color blue      #89b4fa;
-@define-color teal      #94e2d5;
-@define-color green     #a6e3a1;
-@define-color yellow    #f9e2af;
-@define-color peach     #fab387;
-@define-color red       #f38ba8;
+@define-color black #1E1D1D;
+@define-color white #E3CA9A;
+@define-color blue #848A68;
+@define-color cyan #799173;
+@define-color green #979764;
+@define-color magenta #D97E4A;
+@define-color red #D0654B;
+@define-color yellow #E3A138;
 
 * {
     font-family: Arial, Helvetica, sans-serif;
@@ -42,7 +44,7 @@ window#waybar {
     border-width: 0px;
     margin: 0px;
 
-    color: @subtext1;
+    color: @white;
     transition: all 0.2s ease-in-out;
 }
 
