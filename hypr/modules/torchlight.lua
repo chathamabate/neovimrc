@@ -18,6 +18,6 @@ red = "#D0654B"
 yellow = "#E3A138"
 
 return {
-  active_border = blue,
+  active_border = red,
   inactive_border = bright_black,
 }

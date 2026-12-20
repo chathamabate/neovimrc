@@ -10,10 +10,18 @@
     ./hardware-configuration.nix 
     
     # Fetch home manager.
-    (let 
-      home-manager = builtins.fetchTarball "https://github.com/nix-community/home-manager/archive/release-26.05.tar.gz";
-    in 
-      import "${home-manager}/nixos"
+    (
+      let 
+        home-manager = builtins.fetchTarball "https://github.com/nix-community/home-manager/archive/release-26.05.tar.gz";
+      in 
+        import "${home-manager}/nixos"
+    )
+
+    (
+      let
+        silentSDDM = builtins.fetchTarball"https://github.com/uiriansan/SilentSDDM/archive/refs/tags/v1.5.1.tar.gz";
+      in
+        import "${silentSDDM}/nix/module.nix"
     )
   ];
 
@@ -64,10 +72,14 @@
     automatic-timezoned.enable = true;
 
     # May take this out tbh.
+    /*
     displayManager.sddm = {
       enable = true;
-      wayland.enable = true;
     };
+    */
+
+    # Attempting to use xserver just for sddm.
+    xserver.enable = true;
 
     # I believe this is require for some system wide dameon?
     gnome.gnome-keyring = {
@@ -94,6 +106,11 @@
       enable = true;
       withUWSM = true;
       xwayland.enable = true; 
+    };
+
+    silentSDDM = {
+      enable = true;
+      theme = "nord";
     };
   };
 
